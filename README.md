@@ -77,4 +77,4 @@ pdf_merger/
 
 ---
 
-Built by [Alicia Goh](https://github.com/EF361)
+Built by [Jiro](https://github.com/EF361)
